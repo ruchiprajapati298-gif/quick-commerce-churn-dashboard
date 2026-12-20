@@ -1,0 +1,16 @@
+# Python / Virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / Editor / Office lock files
+.DS_Store
+Thumbs.db
+~$*.pptx
+~$*.xlsx
+~$*.docx
+
+# Superseded draft file (use Project_File1_Presentation_Updated.pptx)
+submission/Project_File1_Presentation.pptx

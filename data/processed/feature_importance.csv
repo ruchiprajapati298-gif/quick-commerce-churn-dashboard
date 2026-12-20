@@ -1,0 +1,13 @@
+feature,importance,label
+avg_discount_pct,0.22767472865458482,Avg Discount Pct
+aov_inr,0.10618240221062553,Aov Inr
+delay_rate_pct,0.07925260557368081,Delay Rate Pct
+avg_rating,0.0791292403514829,Avg Rating
+cancel_rate,0.07282910411573984,Cancel Rate
+avg_delivery_mins,0.06889325469721855,Avg Delivery Mins
+total_complaints,0.044857907673857604,Total Complaints
+is_plus_member,0.041344860376653914,Is Plus Member
+cod_order_ratio,0.03857536306565157,Cod Order Ratio
+first_order_disc_pct,0.03797920589737431,First Order Disc Pct
+return_rate,0.022028217072429745,Return Rate
+preferred_payment_UPI,0.01166940139948746,Payment: Upi

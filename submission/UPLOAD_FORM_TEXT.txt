@@ -1,0 +1,20 @@
+=== COPY-PASTE VALUES FOR THE "UPLOAD PROJECT" FORM ===
+
+Project Title * (114 characters | limit: 2-150):
+Indian E-Commerce & Quick-Commerce Customer Churn Prediction, Retention Analytics, and Campaign Planning Dashboard
+
+Problem Statement * (1,284 characters | limit: 10-2000):
+Indian e-commerce and quick-commerce platforms (such as Blinkit, Swiggy Instamart, Zepto, and Myntra) acquire a large volume of new users through aggressive first-order discounts, free delivery offers, and cashback promotions. However, a significant share of these discount-driven customers stop ordering after their first one or two purchases, resulting in high customer churn, inflated customer acquisition cost (CAC), and eroded profitability.
+
+Key operational and behavioral challenges include poor visibility into post-acquisition cohort retention across cities, higher cancellation and drop-off rates linked to Cash-on-Delivery (COD) orders versus UPI payments, and churn triggered by late deliveries, stockouts, or weak category repeat fit. Additionally, marketing teams often allocate retention budgets uniformly instead of targeting high-risk, high-value segments with measurable ROI.
+
+This capstone project delivers an end-to-end analytics, forecasting, and planning solution using SQL (monthly cohort retention & RFM segmentation), Python (churn probability modeling & root-cause driver analysis), Excel / SAP Analytics Cloud (interactive retention dashboard by city tier, payment method, and segment with a retention budget simulation planner), and Generative AI (personalized win-back campaign copy for each high-risk segment) to reduce churn and maximize customer lifetime value.
+
+Project File1 * (PPTX, < 30 MB):
+submission/Project_File1_Presentation.pptx
+
+Project File2 * (PDF, < 30 MB):
+submission/Project_File2_Capstone_Report.pdf
+
+Project Link (optional):
+Upload this folder to GitHub (or deploy app/dashboard.py on Streamlit Community Cloud) and paste the URL here.

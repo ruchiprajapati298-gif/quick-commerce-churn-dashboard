@@ -1,0 +1,29 @@
+product_id,product_name,category,avg_price_inr,margin_pct,repeat_affinity,base_cancel_risk
+SKU-01,Farm Fresh Vegetables Pack,Fresh Produce,240,0.22,1.45,0.08
+SKU-02,Seasonal Fruit Basket,Fresh Produce,320,0.25,1.25,0.09
+SKU-03,Exotic Salad Greens,Fresh Produce,290,0.3,1.05,0.11
+SKU-04,Fresh Coriander & Herbs Combo,Fresh Produce,120,0.28,1.5,0.07
+SKU-05,A2 Milk 1L + Curd Combo,Dairy & Bakery,185,0.19,1.65,0.04
+SKU-06,Multigrain Bread & Butter,Dairy & Bakery,210,0.21,1.55,0.03
+SKU-07,Greek Yogurt & Paneer Pack,Dairy & Bakery,275,0.24,1.35,0.05
+SKU-08,Fresh Croissants (4 pc),Dairy & Bakery,260,0.32,1.15,0.06
+SKU-09,Artisan Masala Chips Bundle,Snacks & Beverages,195,0.31,1.35,0.03
+SKU-10,Cold Brew Coffee (Pack of 4),Snacks & Beverages,380,0.36,1.25,0.04
+SKU-11,Sparkling Juice & Cola Party,Snacks & Beverages,310,0.27,1.2,0.04
+SKU-12,Roasted Dry Fruits 500g,Snacks & Beverages,540,0.33,0.95,0.05
+SKU-13,Hydrating Face Wash & SPF,Personal Care,620,0.42,0.85,0.06
+SKU-14,Herbal Shampoo & Conditioner,Personal Care,490,0.38,0.8,0.05
+SKU-15,Men's Grooming Essentials Kit,Personal Care,740,0.4,0.72,0.07
+SKU-16,Oral Care Family Combo,Personal Care,330,0.34,0.95,0.03
+SKU-17,Liquid Detergent 2L Refill,Household Essentials,460,0.26,1.05,0.04
+SKU-18,Dishwash Gel & Scrub Pack,Household Essentials,285,0.29,1.1,0.03
+SKU-19,Kitchen Towels & Foil Roll,Household Essentials,350,0.31,1.0,0.04
+SKU-20,Surface Disinfectant Twin Pack,Household Essentials,410,0.3,0.92,0.05
+SKU-21,Fast Charger 65W USB-C,Quick Electronics,1290,0.35,0.45,0.14
+SKU-22,Wireless Earbuds Lite,Quick Electronics,1690,0.32,0.4,0.17
+SKU-23,AA/AAA Batteries & Power Strip,Quick Electronics,590,0.34,0.65,0.09
+SKU-24,Braided Lightning/USB Cable,Quick Electronics,450,0.42,0.55,0.11
+SKU-25,Baby Diapers Mega Pack,Baby & Wellness,890,0.28,1.15,0.06
+SKU-26,Electrolyte & Protein Bars,Baby & Wellness,520,0.35,1.1,0.05
+SKU-27,Multivitamin Gummies (60s),Baby & Wellness,680,0.44,0.85,0.06
+SKU-28,First-Aid & Thermometer Kit,Baby & Wellness,760,0.37,0.5,0.08

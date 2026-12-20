@@ -1,0 +1,41 @@
+{
+  "total_customers": 4000,
+  "total_orders": 28649,
+  "total_gmv_inr": 21893422.0,
+  "total_net_rev_inr": 17008223.0,
+  "overall_churn_pct": 73.2,
+  "overall_cancel_pct": 12.4,
+  "overall_delay_pct": 19.7,
+  "m1_avg_retention_pct": 56.6,
+  "m3_avg_retention_pct": 39.9,
+  "cod_cancel_pct": 20.1,
+  "upi_cancel_pct": 10.4,
+  "discount_acq_churn_pct": 81.6,
+  "organic_acq_churn_pct": 60.8,
+  "plus_churn_pct": 56.6,
+  "non_plus_churn_pct": 77.2,
+  "delayed_cancel_pct": 28.6,
+  "ontime_cancel_pct": 8.4,
+  "high_risk_customers": 2356,
+  "revenue_at_risk_inr": 17005963.0,
+  "campaign_budget_inr": 262000.0,
+  "campaign_saved_inr": 958649.0,
+  "campaign_roi_x": 3.66,
+  "best_model": "Random Forest",
+  "model_metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.726,
+      "precision": 0.7489,
+      "recall": 0.9413,
+      "f1": 0.8341,
+      "roc_auc": 0.7381
+    },
+    "Random Forest": {
+      "accuracy": 0.732,
+      "precision": 0.7392,
+      "recall": 0.9795,
+      "f1": 0.8425,
+      "roc_auc": 0.7636
+    }
+  }
+}
